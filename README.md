@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Lakshyaraj-Singh-Rao/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/Lakshyaraj-Singh-Rao/leetcode-solutions/tree/master/1805-number-of-different-integers-in-a-string) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/Lakshyaraj-Singh-Rao/leetcode-solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## Hash Table
 |  |
 | ------- |
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Lakshyaraj-Singh-Rao/leetcode-solutions/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/Lakshyaraj-Singh-Rao/leetcode-solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
 <!---LeetCode Topics End-->
