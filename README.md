@@ -1,3 +1,5 @@
+# i am not gonna use this repo from now on , because it's getting too big and i don't want that. 
+
 # leetcode-solutions
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 
